@@ -58,3 +58,7 @@ body,
   background: #0a0a0a;
   min-height: 100%;
 }
+
+li::marker {
+  color: #f92672;
+}
