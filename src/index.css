@@ -10,44 +10,43 @@ body {
 
 @font-face {
   font-family: "Bougerose";
-  src: url("/src/assets/fonts/Bougerose.otf") format("opentype");
+  src: url("./assets/fonts/Bougerose.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
 }
 @font-face {
     font-family: 'Calendas';
-    src: url('src/assets/fonts/calendas_plus-webfont.woff2') format('woff2'),
-         url('src/assets/fonts/calendas_plus-webfont.woff') format('woff');
+    src: url('./assets/fonts/calendas_plus-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: "SF_Speakeasy";
-    src: url('src/assets/fonts/SF_Speakeasy.ttf') format('opentype');
+    src: url('./assets/fonts/SF_Speakeasy.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: "SF_Speakeasy_italic";
-    src: url('src/assets/fonts/SF_Speakeasy_Oblique.ttf') format('opentype');
+    src: url('./assets/fonts/SF_Speakeasy_Oblique.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: "qhyts";
-    src: url('src/assets/fonts/qhyts.ttf') format('opentype');
+    src: url('./assets/fonts/qhyts.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: "ITAurlionexMedium";
-    src: url('src/assets/fonts/ITAurlionexMedium.otf') format('opentype');
+    src: url('./assets/fonts/ITAurlionexMedium.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: "Koltav-Regular";
-    src: url('src/assets/fonts/Koltav-Regular.ttf') format('opentype');
+    src: url('./assets/fonts/Koltav-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
